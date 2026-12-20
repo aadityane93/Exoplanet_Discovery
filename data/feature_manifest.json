@@ -1,0 +1,125 @@
+{
+  "target": "disposition_label",
+  "label_mapping": {
+    "FALSE POSITIVE": 0,
+    "CONFIRMED": 1
+  },
+  "metadata": [
+    "kepoi_name",
+    "host_group"
+  ],
+  "group_column": "host_group",
+  "variants": {
+    "baseline": {
+      "features": [
+        "koi_period",
+        "koi_duration",
+        "koi_depth",
+        "koi_impact",
+        "koi_ror",
+        "koi_dor",
+        "koi_model_snr",
+        "koi_prad",
+        "koi_sma",
+        "koi_teq",
+        "koi_insol",
+        "koi_steff",
+        "koi_slogg",
+        "koi_srad",
+        "koi_smass",
+        "koi_smet",
+        "koi_kepmag",
+        "koi_srho"
+      ],
+      "labelled_file": "koi_features_baseline.csv",
+      "candidate_file": "koi_candidates_features_baseline.csv"
+    },
+    "log_baseline": {
+      "features": [
+        "log10_koi_period",
+        "koi_duration",
+        "log10_koi_depth",
+        "koi_impact",
+        "log10_koi_ror",
+        "log10_koi_dor",
+        "log10_1p_koi_model_snr",
+        "log10_koi_prad",
+        "log10_koi_sma",
+        "koi_teq",
+        "log10_koi_insol",
+        "koi_steff",
+        "koi_slogg",
+        "log10_koi_srad",
+        "koi_smass",
+        "koi_smet",
+        "koi_kepmag",
+        "log10_koi_srho"
+      ],
+      "labelled_file": "koi_features_log_baseline.csv",
+      "candidate_file": "koi_candidates_features_log_baseline.csv"
+    },
+    "engineered": {
+      "features": [
+        "log10_koi_period",
+        "koi_duration",
+        "log10_koi_depth",
+        "koi_impact",
+        "log10_koi_ror",
+        "log10_koi_dor",
+        "log10_1p_koi_model_snr",
+        "log10_koi_prad",
+        "log10_koi_sma",
+        "koi_teq",
+        "log10_koi_insol",
+        "koi_steff",
+        "koi_slogg",
+        "log10_koi_srad",
+        "koi_smass",
+        "koi_smet",
+        "koi_kepmag",
+        "log10_koi_srho",
+        "transit_duty_cycle",
+        "log10_depth_consistency",
+        "log10_scaled_transit_duration",
+        "log10_stellar_density_solar",
+        "log10_density_consistency"
+      ],
+      "labelled_file": "koi_features_engineered.csv",
+      "candidate_file": "koi_candidates_features_engineered.csv"
+    },
+    "engineered_uncertainty": {
+      "features": [
+        "log10_koi_period",
+        "koi_duration",
+        "log10_koi_depth",
+        "koi_impact",
+        "log10_koi_ror",
+        "log10_koi_dor",
+        "log10_1p_koi_model_snr",
+        "log10_koi_prad",
+        "log10_koi_sma",
+        "koi_teq",
+        "log10_koi_insol",
+        "koi_steff",
+        "koi_slogg",
+        "log10_koi_srad",
+        "koi_smass",
+        "koi_smet",
+        "koi_kepmag",
+        "log10_koi_srho",
+        "transit_duty_cycle",
+        "log10_depth_consistency",
+        "log10_scaled_transit_duration",
+        "log10_stellar_density_solar",
+        "log10_density_consistency",
+        "log10_1p_koi_period_relative_error",
+        "log10_1p_koi_duration_relative_error",
+        "log10_1p_koi_depth_relative_error",
+        "log10_1p_koi_prad_relative_error",
+        "log10_1p_koi_ror_relative_error"
+      ],
+      "labelled_file": "koi_features_engineered_uncertainty.csv",
+      "candidate_file": "koi_candidates_features_engineered_uncertainty.csv"
+    }
+  }
+}
