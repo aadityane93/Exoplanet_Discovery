@@ -1,0 +1,125 @@
+{
+  "random_state": 42,
+  "n_folds": 5,
+  "split_file": "results/test_split.csv",
+  "selection_metric": "average_precision (PR-AUC)",
+  "models": {
+    "majority_dummy": {
+      "file": "results/models/majority_dummy.joblib",
+      "feature_set": "baseline",
+      "tuned": false,
+      "cv_pr_auc": 0.3747,
+      "tuned_params": null
+    },
+    "logistic_regression": {
+      "file": "results/models/logistic_regression.joblib",
+      "feature_set": "engineered_uncertainty",
+      "tuned": true,
+      "cv_pr_auc": 0.9442,
+      "tuned_params": {
+        "logisticregression__C": 0.8531678524172814
+      }
+    },
+    "lda": {
+      "file": "results/models/lda.joblib",
+      "feature_set": "engineered_uncertainty",
+      "tuned": false,
+      "cv_pr_auc": 0.8985,
+      "tuned_params": null
+    },
+    "gaussian_nb": {
+      "file": "results/models/gaussian_nb.joblib",
+      "feature_set": "engineered_uncertainty",
+      "tuned": false,
+      "cv_pr_auc": 0.8789,
+      "tuned_params": null
+    },
+    "knn": {
+      "file": "results/models/knn.joblib",
+      "feature_set": "engineered_uncertainty",
+      "tuned": true,
+      "cv_pr_auc": 0.9576,
+      "tuned_params": {
+        "kneighborsclassifier__weights": "distance",
+        "kneighborsclassifier__p": 1,
+        "kneighborsclassifier__n_neighbors": 51
+      }
+    },
+    "svm_rbf": {
+      "file": "results/models/svm_rbf.joblib",
+      "feature_set": "engineered_uncertainty",
+      "tuned": true,
+      "cv_pr_auc": 0.9703,
+      "tuned_params": {
+        "svc__gamma": 0.03,
+        "svc__C": 10.0
+      }
+    },
+    "decision_tree": {
+      "file": "results/models/decision_tree.joblib",
+      "feature_set": "engineered_uncertainty",
+      "tuned": true,
+      "cv_pr_auc": 0.9174,
+      "tuned_params": {
+        "decisiontreeclassifier__min_samples_leaf": 20,
+        "decisiontreeclassifier__max_depth": null,
+        "decisiontreeclassifier__criterion": "gini"
+      }
+    },
+    "random_forest": {
+      "file": "results/models/random_forest.joblib",
+      "feature_set": "engineered_uncertainty",
+      "tuned": true,
+      "cv_pr_auc": 0.9663,
+      "tuned_params": {
+        "randomforestclassifier__min_samples_leaf": 1,
+        "randomforestclassifier__max_features": 0.3,
+        "randomforestclassifier__max_depth": null
+      }
+    },
+    "extra_trees": {
+      "file": "results/models/extra_trees.joblib",
+      "feature_set": "engineered_uncertainty",
+      "tuned": true,
+      "cv_pr_auc": 0.9701,
+      "tuned_params": {
+        "extratreesclassifier__min_samples_leaf": 2,
+        "extratreesclassifier__max_features": 0.7,
+        "extratreesclassifier__max_depth": null
+      }
+    },
+    "adaboost": {
+      "file": "results/models/adaboost.joblib",
+      "feature_set": "engineered_uncertainty",
+      "tuned": false,
+      "cv_pr_auc": 0.9536,
+      "tuned_params": null
+    },
+    "hist_gradient_boosting": {
+      "file": "results/models/hist_gradient_boosting.joblib",
+      "feature_set": "engineered_uncertainty",
+      "tuned": true,
+      "cv_pr_auc": 0.9736,
+      "tuned_params": {
+        "min_samples_leaf": 40,
+        "max_leaf_nodes": 31,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.0
+      }
+    },
+    "mlp": {
+      "file": "results/models/mlp.joblib",
+      "feature_set": "engineered_uncertainty",
+      "tuned": true,
+      "cv_pr_auc": 0.9699,
+      "tuned_params": {
+        "mlpclassifier__learning_rate_init": 0.003,
+        "mlpclassifier__hidden_layer_sizes": [
+          64,
+          32
+        ],
+        "mlpclassifier__alpha": 0.1
+      }
+    }
+  }
+}
